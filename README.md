@@ -42,4 +42,5 @@ The happy path above hides the operational debt. The production checklist below 
 
 ## Further reading
 
+- [Business Metrics Dashboard Alternative With Custom API Totals (For Nightly Runs)](docs/business-metrics-dashboard-alternative-with-custo-4nkdyt.md)
 - [API Credential Access Audit: 5 Key Inventory Controls for Event Outages](docs/api-credential-access-audit-5-key-inventory-contr-1k8x70.md)
